@@ -1,0 +1,17 @@
+name = "serverless-url-shortener"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+# KV: a key-value store replicated to every edge location. The redirect lookup
+# reads from here — it must be fast everywhere, and it is read far more than written.
+[[kv_namespaces]]
+binding = "LINKS"
+id = "placeholder_replace_after_wrangler_kv_create"
+preview_id = "local"
+
+# D1: serverless SQLite. Analytics are relational and queried with aggregations,
+# which is exactly what KV is bad at.
+[[d1_databases]]
+binding = "DB"
+database_name = "shortener"
+database_id = "placeholder_replace_after_wrangler_d1_create"

@@ -6,12 +6,11 @@ compatibility_date = "2026-01-01"
 # reads from here — it must be fast everywhere, and it is read far more than written.
 [[kv_namespaces]]
 binding = "LINKS"
-id = "placeholder_replace_after_wrangler_kv_create"
-preview_id = "local"
+id = "0bd75b615a6048b8b3ed080dcfe0faa3"
 
 # D1: serverless SQLite. Analytics are relational and queried with aggregations,
 # which is exactly what KV is bad at.
 [[d1_databases]]
 binding = "DB"
 database_name = "shortener"
-database_id = "placeholder_replace_after_wrangler_d1_create"
+database_id = "b28289c1-20c4-424c-8158-a78b7cbdcae3"
